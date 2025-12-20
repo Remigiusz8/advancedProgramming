@@ -6,5 +6,6 @@ def numbers_by_twos(numbers):
 
     return numbers_list
 
-random_numbers = [33,6,7,886,2,0,21,55,74,2]
+
+random_numbers = [33, 6, 7, 886, 2, 0, 21, 55, 74, 2]
 print(numbers_by_twos(random_numbers))

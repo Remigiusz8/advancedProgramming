@@ -6,5 +6,6 @@ def only_even(numbers):
 
     return even_numbers
 
-random_numbers = [123,2,67,8,4,99,434,5,8,0]
+
+random_numbers = [123, 2, 67, 8, 4, 99, 434, 5, 8, 0]
 print(only_even(random_numbers))
