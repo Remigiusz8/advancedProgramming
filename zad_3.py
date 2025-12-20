@@ -3,7 +3,8 @@ def check_if_even(number: int) -> bool:
         return True
     else:
         return False
-    
+
+
 checked_number = check_if_even(4)
 
 if checked_number:

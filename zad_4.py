@@ -3,5 +3,6 @@ def check_sum(num1: int, num2: int, num3: int) -> bool:
         return True
     else:
         return False
-    
-print(check_sum(0,2,3))
+
+
+print(check_sum(0, 2, 3))

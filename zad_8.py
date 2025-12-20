@@ -4,11 +4,12 @@ import argparse
 
 
 class Brewery:
-    def __init__(self, id: str, name: str, brewery_type: str, address_1: str,
-                 address_2: str, address_3: str, city: str, state_province: str,
-                 postal_code: str, country: str, longitude: float, latitude: float,
+    def __init__(self, id: str, name: str, brewery_type: str,
+                 address_1: str, address_2: str, address_3: str,
+                 city: str, state_province: str, postal_code: str,
+                 country: str, longitude: float, latitude: float,
                  phone: str, website_url: str, state: str, street: str):
-        
+
         self.id = id
         self.name = name
         self.brewery_type = brewery_type
@@ -46,7 +47,9 @@ STATE: {self.state},
 STREET: {self.street}
 '''
 
-request = urllib.request.Request("https://api.openbrewerydb.org/v1/breweries?per_page=20")
+
+request = urllib.request.Request(
+    "https://api.openbrewerydb.org/v1/breweries?per_page=20")
 with urllib.request.urlopen(request) as response:
     data = response.read()
     data = json.loads(data.decode('ascii'))

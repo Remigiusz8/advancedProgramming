@@ -5,6 +5,6 @@ def list_operations(list1: list, list2: list) -> list:
     return list_powered
 
 
-list1 = [1,3,5,2]
-list2 = [5,6,7,9]
+list1 = [1, 3, 5, 2]
+list2 = [5, 6, 7, 9]
 print(list_operations(list1, list2))
