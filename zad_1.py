@@ -9,10 +9,10 @@ class Student:
             return True
         else:
             return False
-        
 
-s1 = Student("Marek", [67,40,55,60])
+
+s1 = Student("Marek", [67, 40, 55, 60])
 print('S1: ', s1.is_passed())
 
-s2 = Student("Natalia", [33,60,40,33])
+s2 = Student("Natalia", [33, 60, 40, 33])
 print('S2: ', s2.is_passed())

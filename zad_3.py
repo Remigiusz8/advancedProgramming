@@ -34,7 +34,8 @@ class Flat(Property):
         return f"""
 {super().__str__()}
 Floor: {self.floor}"""
-    
+
+
 h = House(70.22, 5, 123211.00, "23 Governor Rd", 80)
 f = Flat(50.05, 3, 100000.50, "Workers estate 1b/22", 4)
 
