@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Person detection</title>
+</head>
+<body>
+<center>
+<h1>Person detection</h1>
+
+<form method="post" enctype="multipart/form-data">
+    {{ form.hidden_tag() }}
+
+    {% for error in form.photo.errors %}
+        <span style="color: red;">{{ error }}</span>
+    {% endfor %}
+
+    {{ form.photo(class="form-control") }}
+    {{ form.submit(class="btn btn-success") }}
+</form>
+</center>
+</body>
+</html>
